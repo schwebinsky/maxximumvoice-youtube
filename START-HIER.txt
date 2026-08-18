@@ -1,0 +1,14 @@
+MAXXIMUM Voice – GitHub-Paket
+=============================
+
+Dieses Paket kommt in ein eigenes GitHub-Repository.
+
+1. Alle Dateien in das Repository hochladen.
+2. Unter Settings → Pages als Quelle "GitHub Actions" auswählen.
+3. Den Workflow "Build static MAXXIMUM Voice website" starten.
+
+Der Workflow aktualisiert das neueste YouTube-Video alle sechs Stunden,
+erzeugt die statische Website und veröffentlicht sie über GitHub Pages.
+
+Ausführliche Hinweise: STATIC-HOSTING.md
+
